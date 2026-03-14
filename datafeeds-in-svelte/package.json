@@ -10,7 +10,7 @@
   "devDependencies": {
     "@sveltejs/adapter-auto": "next",
     "@sveltejs/kit": "next",
-    "ethers": "^5.5.3",
+    "ethers": "^6.16.0",
     "svelte": "^3.44.0"
   },
   "type": "module"
